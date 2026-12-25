@@ -1,5 +1,7 @@
 # eBirdRecentHotspot
 
+![Project preview](docs/project-preview.webp)
+
 [近期熱門鳥點](https://christorng.idv.tw/eBirdRecentHotspot/)：依台灣縣市、日期與鳥點整理 eBird 公開鳥單，支援手機及桌面、地圖與清單連結、縣市選擇及近期熱度排序。
 
 - 使用 eBird 官方 API；每天更新最近四日，補登或修改可手動回抓。前端不接觸 API key。
